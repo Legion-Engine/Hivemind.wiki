@@ -12,3 +12,4 @@ WAIT ; Waits for all above commands to finish
 ```
 
 The Frontend is created with TkInter:
+![media/hivemind-client-frontend.png](media/hivemind-client-frontend.png)
