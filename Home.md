@@ -13,3 +13,18 @@ WAIT ; Waits for all above commands to finish
 
 The Frontend is created with TkInter:
 ![media/hivemind-client-frontend.png](media/hivemind-client-frontend.png)
+
+Progress:
+
+- [x] Client can connect with server
+- [x] Client and server can exchange Messages async
+- [x] Server emits jobs, client executes them
+- [x] Server creates networks share, client connects to it
+- [x] Client has a frontend that shows status and loaded folder
+- [x] Client can schedule jobs on the Server
+- [x] Server keeps track of individual workspace sessions to allow for application based execution
+- [x] Client works with workspaces to keep track of progress of the currently running job
+- [x] Client copies output folder when Taks is done
+
+# WARNING WARNING WARNING
+Do **NOT** under any circumstance run the server or the client on an open untrusted network. The traffic is not encrypted, not verified and the environments are not isolated! it is basically the perfect platform for an attacker. run this in your local lan only!
